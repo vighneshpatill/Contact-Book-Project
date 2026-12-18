@@ -31,4 +31,4 @@ The Contact Book Project is a Python-based application that helps users manage t
 - Database Connectivity
 
 ## Author
-Sakshi Terdale
+Vighnesh Patil
